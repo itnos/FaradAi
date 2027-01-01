@@ -2,7 +2,7 @@
 
 **FaradAi — своего рода клетка Фарадея для приложений.** Создайте несколько рабочих профилей на одном компьютере с Windows или macOS. В одном ведите бухгалтерию в ChatGPT, во втором разрабатывайте приложение с Claude Code и Codex, в третьем собирайте материалы в браузере. У каждого профиля свои файлы, входы в аккаунты и подключение к интернету.
 
-[**Скачать для Windows 11** · x64 и ARM64 · EXE](https://github.com/itnos/FaradAi/releases/download/windows-D46/FaradAi-Portable-D46.exe)　•　[**Скачать для Mac** · Apple Silicon · TAR.GZ](https://github.com/itnos/FaradAi/releases/download/macos-D35/FaradAi-D35-macOS-arm64.app.tar.gz)
+[**Скачать для Windows 11** · x64 и ARM64 · EXE](https://github.com/itnos/FaradAi/releases/latest/download/FaradAi-Portable.exe)　•　[**Скачать для Mac** · Apple Silicon · TAR.GZ](https://github.com/itnos/FaradAi/releases/download/macos-D35/FaradAi-D35-macOS-arm64.app.tar.gz)
 
 Тестовые выпуски · [Windows 0.1.16 (46)](https://github.com/itnos/FaradAi/releases/tag/windows-D46) · [Mac 0.1.5 (35)](https://github.com/itnos/FaradAi/releases/tag/macos-D35)
 
@@ -52,6 +52,6 @@
 
 Откройте **«Настройки» → «Обновление» → «Проверить»**. FaradAi получает обновления с GitHub отдельно для Windows и macOS. Когда появится новая версия, нажмите **«Обновить»**, затем **«Установить и перезапустить»**.
 
-В Windows 0.1.16 по умолчанию используется VPN из FaradAi. Если хотите получать обновления через сеть компьютера, например через уже подключённую Amnezia, отключите **«Обновлять через VPN»**. Для этого режима запускать профиль не требуется.
+В Windows по умолчанию используется VPN из FaradAi. Если хотите получать обновления через сеть компьютера, например через уже подключённую Amnezia, отключите **«Обновлять через VPN»**. Для этого режима запускать профиль не требуется.
 
 На снимках показан интерфейс FaradAi с демонстрационными профилями и примерами IP-адресов.
